@@ -1,0 +1,156 @@
+respondent_id,region,age_group,product,satisfaction_score,nps_score,purchase_amount,channel,response_date
+R1001,North,,Product B,2,,3755.21,store ,28-02-2026
+R1002,West,,Product A,5,9,,online,23-09-2026
+R1003,South,35-44,Product A,2,,1533.78,online,13-06-2026
+R1004,North,35-44,Product B,1,,799.17,Store,27-02-2026
+R1005,East,55+,Product B,,1,,online,12-05-2026
+R1006,South,45-54,Product B,3,2,1205.63,ONLINE,15-02-2026
+R1007,,25-34,Product B,,,3486.15,,17-01-2026
+R1008,North,45-54,Product B,,9,1710.45,App,22-08-2026
+R1009,West,25-34,Product A,5,4,2256.48,store ,21-07-2026
+R1010,South,25-34,Product C,1,1,967.91,App,12-07-2026
+R1011,West,45-54,Product C,5,0,749.85,store ,20-05-2026
+R1012,North,25-34,Product B,,,1464.27,store ,26-03-2026
+R1013,North,35-44,Product C,2,2,975.44,,10-09-2026
+R1014,,18-24,Product A,3,3,,store ,12-02-2026
+R1015,West,55+,Product A,4,8,2732.83,store ,16-07-2026
+R1016,,25-34,Product C,,10,4518.15,Store,17-02-2026
+R1017,South,18-24,Product C,5,3,,App,17-01-2026
+R1018,North,35-44,Product A,3,10,2788.32,App,17-08-2026
+R1019,West,25-34,Product A,4,5,2441.72,App,13-01-2026
+R1020,North,35-44,Product A,2,8,2225.03,ONLINE,17-08-2026
+R1021,North,55+,Product A,,8,4851.18,,15-04-2026
+R1022,West,25-34,Product B,2,6,,Store,24-05-2026
+R1023,East,55+,Product C,2,3,4849.8,store ,11-09-2026
+R1024,East,55+,Product B,5,2,,store ,15-02-2026
+R1025,North,25-34,Product B,5,3,390.76,Online,28-07-2026
+R1026,,35-44,Product A,3,3,828.22,App,24-05-2026
+R1027,East,18-24,Product A,5,1,,online,18-09-2026
+R1028,South,18-24,Product A,2,7,3576.99,store ,10-09-2026
+R1029,,18-24,Product A,1,,1507.27,store ,20-04-2026
+R1030,South,35-44,Product C,1,1,4180.87,Online,20-01-2026
+R1031,South,35-44,Product A,5,,246.41,Online,27-03-2026
+R1032,North,55+,Product C,2,0,4515.11,,21-01-2026
+R1033,South,18-24,Product B,4,9,4643.67,online,15-03-2026
+R1034,West,,Product C,4,10,4091.6,ONLINE,13-03-2026
+R1035,West,45-54,Product A,4,5,4017.66,online,10-04-2026
+R1036,South,35-44,Product A,3,5,2118.46,,20-09-2026
+R1037,North,35-44,Product A,3,0,2285.91,App,23-06-2026
+R1038,,18-24,Product B,2,4,,Store,26-01-2026
+R1039,,25-34,Product B,,5,3384.26,Online,26-05-2026
+R1040,East,35-44,Product B,5,2,3391.66,Store,28-03-2026
+R1041,East,18-24,Product B,4,9,1746.8,Store,16-08-2026
+R1042,,25-34,Product C,5,10,1808.9,,19-04-2026
+R1043,South,25-34,Product A,,7,3888.75,Store,28-07-2026
+R1044,South,45-54,Product B,2,10,4484.77,,23-02-2026
+R1045,South,55+,Product B,,3,782.52,online,26-08-2026
+R1046,,45-54,Product C,5,6,2829.79,online,24-08-2026
+R1047,East,35-44,Product C,2,4,3625.02,online,20-05-2026
+R1048,East,18-24,Product A,4,,1226.97,Store,20-07-2026
+R1049,,18-24,Product A,4,9,293.75,,25-07-2026
+R1050,North,35-44,Product B,4,8,2821.44,store ,25-04-2026
+R1051,South,45-54,Product A,,10,3676.07,,14-08-2026
+R1052,,45-54,Product C,1,1,851.36,Store,11-03-2026
+R1053,East,25-34,Product B,4,4,4193.24,ONLINE,25-02-2026
+R1054,North,18-24,Product B,1,10,,Online,16-04-2026
+R1055,North,25-34,Product A,1,9,2432.16,ONLINE,15-06-2026
+R1056,,18-24,Product A,1,9,,ONLINE,22-07-2026
+R1057,South,25-34,Product A,3,10,781.06,store ,21-01-2026
+R1058,,35-44,Product A,3,0,4147.19,Online,21-07-2026
+R1059,West,45-54,Product A,,4,4614.16,,24-08-2026
+R1060,West,55+,Product B,2,1,2363.85,,28-08-2026
+R1061,,35-44,Product A,3,2,1903.16,ONLINE,18-06-2026
+R1062,,35-44,Product C,,3,,App,25-07-2026
+R1063,,45-54,Product C,4,0,,online,17-07-2026
+R1064,East,35-44,Product B,3,6,2841.86,ONLINE,18-08-2026
+R1065,East,18-24,Product C,1,,3858.51,online,16-04-2026
+R1066,West,55+,Product C,1,3,1932.23,ONLINE,27-01-2026
+R1067,South,18-24,Product C,2,10,2556.22,,28-01-2026
+R1068,East,45-54,Product B,1,4,2493.1,,22-02-2026
+R1069,West,18-24,Product A,5,4,,online,27-02-2026
+R1070,West,55+,Product A,4,7,1627.3,store ,19-07-2026
+R1071,,55+,Product C,2,10,3370.06,online,15-04-2026
+R1072,,18-24,Product B,5,7,1311.09,App,24-05-2026
+R1073,North,35-44,Product C,2,6,1279.09,online,14-05-2026
+R1074,North,35-44,Product C,5,4,2449.75,ONLINE,18-07-2026
+R1075,,45-54,Product A,4,,1401.77,Online,28-04-2026
+R1076,,35-44,Product C,,2,3327.25,ONLINE,28-03-2026
+R1077,West,45-54,Product A,4,5,702.08,online,23-06-2026
+R1078,West,45-54,Product C,,1,1751.71,,26-07-2026
+R1079,North,55+,Product B,2,8,3830.93,App,11-08-2026
+R1080,South,25-34,Product B,,7,4871.1,store ,15-04-2026
+R1081,East,55+,Product B,1,7,3309.01,online,19-08-2026
+R1082,,45-54,Product B,2,7,2041.21,store ,14-09-2026
+R1083,North,45-54,Product B,5,4,1557.63,ONLINE,14-08-2026
+R1084,West,35-44,Product B,5,6,1744.53,online,28-04-2026
+R1085,West,45-54,Product A,4,,2029.91,App,25-03-2026
+R1086,North,55+,Product B,4,1,2393.25,App,23-03-2026
+R1087,South,35-44,Product B,4,10,,ONLINE,22-09-2026
+R1088,East,45-54,Product C,,1,3485.12,ONLINE,12-04-2026
+R1089,West,18-24,Product B,3,0,,,19-01-2026
+R1090,East,25-34,Product A,5,10,1015.92,Online,17-07-2026
+R1091,West,25-34,Product A,3,7,245.11,,19-08-2026
+R1092,,45-54,Product B,3,10,3513.5,Store,16-05-2026
+R1093,West,18-24,Product A,3,9,3556.54,Online,18-07-2026
+R1094,North,18-24,Product C,3,3,1891.14,App,18-04-2026
+R1095,South,18-24,Product B,1,9,830.78,ONLINE,23-06-2026
+R1096,South,55+,Product B,3,2,4158.51,Store,20-05-2026
+R1097,North,18-24,Product A,2,10,4903.72,,21-09-2026
+R1098,North,18-24,Product B,4,5,3427.24,store ,21-07-2026
+R1099,North,45-54,Product A,5,5,1262.56,Online,19-08-2026
+R1100,West,18-24,Product A,4,1,,store ,22-03-2026
+R1101,West,55+,Product B,,2,3343.63,,23-08-2026
+R1102,East,,Product B,4,3,676.9,App,27-06-2026
+R1103,East,35-44,Product A,4,1,3280.18,store ,11-01-2026
+R1104,East,25-34,Product C,5,3,4102.65,online,14-06-2026
+R1105,,,Product A,5,4,727.65,,14-01-2026
+R1106,North,25-34,Product C,2,4,,App,26-07-2026
+R1107,North,45-54,Product B,5,9,2618.43,store ,26-01-2026
+R1108,East,18-24,Product A,4,6,2553.29,Store,12-02-2026
+R1109,East,18-24,Product A,,9,1760.89,store ,19-09-2026
+R1110,West,45-54,Product A,1,10,3891.02,App,23-04-2026
+R1111,West,45-54,Product B,4,6,1700.23,ONLINE,21-05-2026
+R1112,South,45-54,Product A,1,1,3774.03,ONLINE,27-03-2026
+R1113,North,55+,Product C,1,6,3393.63,,11-07-2026
+R1114,East,35-44,Product A,2,2,1276.38,Online,27-06-2026
+R1115,East,35-44,Product C,4,8,4128.45,store ,10-09-2026
+R1116,,35-44,Product A,,4,1884.91,online,28-03-2026
+R1117,West,18-24,Product A,2,6,1836.3,ONLINE,20-05-2026
+R1118,,18-24,Product A,5,0,1506.09,App,25-07-2026
+R1119,,35-44,Product A,1,5,1559.58,App,26-08-2026
+R1120,East,,Product B,1,0,4737.56,,18-03-2026
+R1121,East,18-24,Product B,2,2,3577.62,store ,21-09-2026
+R1122,North,18-24,Product B,,1,2963.64,store ,23-07-2026
+R1123,East,18-24,Product B,5,7,4614.89,Online,13-07-2026
+R1124,South,45-54,Product C,,4,1263.55,,12-03-2026
+R1125,,55+,Product C,3,5,4130.95,,17-03-2026
+R1126,North,25-34,Product A,,1,3909.67,Store,28-08-2026
+R1127,,55+,Product C,5,5,3210.64,online,12-08-2026
+R1128,West,35-44,Product B,3,8,,Store,11-08-2026
+R1129,North,35-44,Product A,1,9,2045.52,store ,11-09-2026
+R1130,West,55+,Product C,5,7,4797.07,Store,20-02-2026
+R1131,North,25-34,Product A,4,7,3127.07,ONLINE,19-06-2026
+R1132,West,35-44,Product C,,10,1782.52,store ,19-07-2026
+R1133,East,55+,Product A,5,10,1879.14,App,14-07-2026
+R1134,,18-24,Product B,,5,3416.56,,12-09-2026
+R1135,West,18-24,Product B,2,5,2534.1,online,14-03-2026
+R1136,North,18-24,Product C,,8,,ONLINE,22-03-2026
+R1137,South,55+,Product A,1,6,3654.01,Store,24-05-2026
+R1138,South,35-44,Product B,2,5,2938.01,Store,19-08-2026
+R1139,West,45-54,Product A,5,2,450.46,Store,27-06-2026
+R1140,North,55+,Product A,2,4,2664.09,,12-07-2026
+R1141,South,35-44,Product A,4,8,2053.6,Online,17-06-2026
+R1142,North,18-24,Product C,2,2,,,14-08-2026
+R1143,West,18-24,Product A,,3,2834.26,App,23-09-2026
+R1144,North,25-34,Product B,2,6,3189.49,Online,25-02-2026
+R1145,,55+,Product C,2,4,3151.09,online,15-07-2026
+R1146,North,35-44,Product A,5,8,2636.59,Online,25-07-2026
+R1147,North,35-44,Product B,3,1,3718.12,App,28-02-2026
+R1148,East,35-44,Product C,,2,3486.48,App,15-08-2026
+R1149,South,45-54,Product A,1,3,1714.86,ONLINE,22-09-2026
+R1150,,18-24,Product C,3,0,1793.24,Online,23-06-2026
+R1015,West,55+,Product A,4,8,2732.83,store ,16-07-2026
+R1099,North,45-54,Product A,5,5,1262.56,Online,19-08-2026
+R1076,,35-44,Product C,,2,3327.25,ONLINE,28-03-2026
+R1017,South,18-24,Product C,5,3,,App,17-01-2026
+R1132,West,35-44,Product C,,10,1782.52,store ,19-07-2026

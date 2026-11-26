@@ -1,0 +1,23 @@
+{
+  "required_columns": [
+    "respondent_id",
+    "gender",
+    "age",
+    "region",
+    "income_bracket",
+    "satisfaction_q1",
+    "satisfaction_q2",
+    "satisfaction_q3",
+    "total_score"
+  ],
+  "age": {
+    "minimum": 18,
+    "maximum": 100
+  },
+  "region": [
+    "North",
+    "South",
+    "East",
+    "West"
+  ]
+}
