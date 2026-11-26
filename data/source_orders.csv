@@ -1,0 +1,13 @@
+respondent_id,region,channel,product,purchase_amount,response_date
+R001,North,Online,Laptop,1200,2026-09-01
+R002,North,Online,Phone,800,2026-09-01
+R003,North,Store,Tablet,500,2026-09-02
+R004,South,Online,Phone,650,2026-09-02
+R005,South,Store,Laptop,900,2026-09-03
+R006,South,Store,Tablet,400,2026-09-03
+R007,East,Online,Tablet,300,2026-09-04
+R008,East,Store,Phone,750,2026-09-04
+R009,West,Online,Laptop,1100,2026-09-05
+R010,West,Store,Phone,600,2026-09-05
+R011,West,Store,Tablet,450,2026-09-06
+R012,North,Store,Phone,350,2026-09-06
