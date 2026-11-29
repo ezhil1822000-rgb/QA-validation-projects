@@ -1,5 +1,5 @@
 import pandas as pd
-from src.csv_validator import schema_validator,rules_validator
+from src.csv_validator import schema_validator,rules_validator,load_csv
 import pytest
 
 
@@ -27,5 +27,18 @@ def test_rules_validator_age_boundaries(sample_rules,valid_df,test_age,expected_
     schema_payload=schema_validator(valid_df,sample_rules["required_columns"])
     actual=rules_validator(sample_rules,valid_df,schema_payload)
     assert actual["passed"] is expected_result
+
+@pytest.mark.parametrize("test_region,expected_passed,expected_count",[("Northh",False,1),("Central",False,1),("",False,1),("north",False,1)])
+def test_rules_validator_region_check(sample_rules,valid_df,test_region,expected_passed,expected_count):
+    valid_df.loc[0,"region"]=test_region
+    schema_payload=schema_validator(valid_df,sample_rules["required_columns"])
+    actual=rules_validator(sample_rules,valid_df,schema_payload)
+    assert actual["passed"] is expected_passed
+    assert actual["failed_record_count"] == expected_count
+
+
+def test_load_csv_raises_file_not_found_for_missing_path():
+    with pytest.raises(FileNotFoundError):
+        load_csv("data/nonexistent_file.csv")
     
     
