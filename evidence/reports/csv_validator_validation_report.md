@@ -2,32 +2,32 @@
 
 **File Path:** `evidence/reports/csv_validator_validation_report.md`  
 **Date:** November 29, 2026  
-**Automated Test Suite (`pytest`):** PASS (6 test functions / 12 test cases passing)  
+**Automated Test Suite (`pytest`):** PASS (6 test functions / 12 test cases passing)
 
 ---
 
 ## 1. Scope & Artefacts Evaluated
 
-* **Application Under Test:** `src/csv_validator.py` (`run_config_validation()` and `validate_csv()`)
-* **Configuration:** `config/rules.json`
-* **Datasets Evaluated (Synthetic):**
-  * **Dataset 1:** `data/survey_validation_dataset.csv` (`304` total records in Pandas; `303` non-blank `respondent_id` rows in Excel `COUNTA`)
-  * **Dataset 2:** `data/survey_data_messy.csv` (`155` total records)
-* **Independent Verification Source:** `evidence/defect_list_survey.md` (Excel `$`-anchored formulas and filter sweep)
+- **Application Under Test:** `src/csv_validator.py` (`run_config_validation()` and `validate_csv()`)
+- **Configuration:** `config/rules.json`
+- **Datasets Evaluated (Synthetic):**
+  - **Dataset 1:** `data/survey_validation_dataset.csv` (`304` total records in Pandas; `303` non-blank `respondent_id` rows in Excel `COUNTA`)
+  - **Dataset 2:** `data/survey_data_messy.csv` (`155` total records)
+- **Independent Verification Source:** `evidence/defect_list_survey.md` (Excel `$`-anchored formulas and filter sweep)
 
 ---
 
 ## 2. Checks Executed
 
-* **Layer 2 (`run_config_validation()` against `config/rules.json` on Dataset 1):**
-  * **Schema Validation:** Exact header presence check across all 9 required fields (`respondent_id`, `gender`, `age`, `region`, `income_bracket`, `satisfaction_q1`, `satisfaction_q2`, `satisfaction_q3`, `total_score`).
-  * **Age Bounds:** Inclusive range check (`18 <= age <= 100`).
-  * **Region Domain:** Case-sensitive exact string match (`North`, `South`, `East`, `West`).
-* **Layer 3 (`validate_csv()` on Dataset 2):**
-  * **Primary Key Uniqueness:** Duplicate `respondent_id` detection (`primary_key_check`).
-  * **Null Audit:** Missing value counts and percentages across all 9 columns (`null_audit`).
-  * **Channel Domain:** Case-insensitive, whitespace-trimmed validation against allowed values `app`, `store`, `online` (`domain_check`).
-  * **Regional Aggregation:** Sum (`2` decimal places) and non-null count of `purchase_amount` grouped by `region`, tracking blank-region exclusions (`aggregation_summary`).
+- **Layer 2 (`run_config_validation()` against `config/rules.json` on Dataset 1):**
+  - **Schema Validation:** Exact header presence check across all 9 required fields (`respondent_id`, `gender`, `age`, `region`, `income_bracket`, `satisfaction_q1`, `satisfaction_q2`, `satisfaction_q3`, `total_score`).
+  - **Age Bounds:** Inclusive range check (`18 <= age <= 100`).
+  - **Region Domain:** Case-sensitive exact string match (`North`, `South`, `East`, `West`).
+- **Layer 3 (`validate_csv()` on Dataset 2):**
+  - **Primary Key Uniqueness:** Duplicate `respondent_id` detection (`primary_key_check`).
+  - **Null Audit:** Missing value counts and percentages across all 9 columns (`null_audit`).
+  - **Channel Domain:** Case-insensitive, whitespace-trimmed validation against allowed values `app`, `store`, `online` (`domain_check`).
+  - **Regional Aggregation:** Sum (`2` decimal places) and non-null count of `purchase_amount` grouped by `region`, tracking blank-region exclusions (`aggregation_summary`).
 
 ---
 
@@ -46,30 +46,31 @@
 
 ## 4. Validation Results Summary
 
-* **Dataset 1 (`data/survey_validation_dataset.csv`): FAIL (`"passed": false`)**
-  * **Reason:** Fails Layer 2 `run_config_validation()` rules due to **9 failed records** out of **304 total records** (`6` non-blank age violations across 5 unique IDs, `2` non-blank region violations, and `1` blank `NaN` row).
-* **Dataset 2 (`data/survey_data_messy.csv`): FAIL**
-  * **Reason:** Fails Layer 3 `validate_csv()` data quality thresholds due to **5 extra duplicate `respondent_id` rows** (`R1015, R1017, R1076, R1099, R1132`) and high null rates (`26` null `channel` rows and `32` null `region` rows excluded from regional aggregation).
+- **Dataset 1 (`data/survey_validation_dataset.csv`): FAIL (`"passed": false`)**
+  - **Reason:** Fails Layer 2 `run_config_validation()` rules due to **9 failed records** out of **304 total records** (`6` non-blank age violations across 5 unique IDs, `2` non-blank region violations, and `1` blank `NaN` row).
+- **Dataset 2 (`data/survey_data_messy.csv`): FAIL**
+  - **Reason:** Fails Layer 3 `validate_csv()` data quality thresholds due to **5 extra duplicate `respondent_id` rows** (`R1015, R1017, R1076, R1099, R1132`) and high null rates (`26` null `channel` rows and `32` null `region` rows excluded from regional aggregation).
 
 ---
 
 ## 5. Limits & Out-of-Scope Findings
 
 1. **Unvalidated Columns in Dataset 1 (`config/rules.json` Gaps):**
-   * **`gender`:** Not enforced by `rules.json`; filter sweep revealed invalid values (`M`, `9`, `femle`).
-   * **`satisfaction_q1` – `satisfaction_q3`:** No scale bounds enforced; `satisfaction_q1` contains values `> 5` and blanks, `satisfaction_q2` contains blanks, and `satisfaction_q3` contains negative scores.
-   * **`total_score`:** No cross-column arithmetic check; contains values `> 15` and rows where `total_score <> SUM(satisfaction_q1:satisfaction_q3)`.
-   * **`income_bracket`:** Not enforced by `rules.json` (no out-of-domain values observed in dropdown).
+   - **`gender`:** Not enforced by `rules.json`; filter sweep revealed invalid values (`M`, `9`, `femle`).
+   - **`satisfaction_q1` – `satisfaction_q3`:** No scale bounds enforced; `satisfaction_q1` contains values `> 5` and blanks, `satisfaction_q2` contains blanks, and `satisfaction_q3` contains negative scores.
+   - **`total_score`:** No cross-column arithmetic check; contains values `> 15` and rows where `total_score <> SUM(satisfaction_q1:satisfaction_q3)`.
+   - **`income_bracket`:** Not enforced by `rules.json` (no out-of-domain values observed in dropdown).
 2. **Unvalidated Columns in Dataset 2 (`validate_csv()` Gaps):**
-   * `age_group`, `product`, `satisfaction_score`, `nps_score`, `purchase_amount`, and `response_date` are not checked for domain values, numeric ranges, or date boundaries beyond null counting (`age_group`: 6 blanks, `satisfaction_score`: 29 blanks, `nps_score`: 11 blanks, `purchase_amount`: 21 blanks).
+   - `age_group`, `product`, `satisfaction_score`, `nps_score`, `purchase_amount`, and `response_date` are not checked for domain values, numeric ranges, or date boundaries beyond null counting (`age_group`: 6 blanks, `satisfaction_score`: 29 blanks, `nps_score`: 11 blanks, `purchase_amount`: 21 blanks).
 3. **Synthetic Data Constraint:**
-   * Both CSV files are synthetic test datasets designed to exercise validation edge cases and do not represent production survey distributions.
+   - Both CSV files are synthetic test datasets designed to exercise validation edge cases and do not represent production survey distributions.
 
 ---
 
 ## Appendix A: Raw Validator Output (Unedited)
 
 ### A.1 Dataset 1 (`=== Config-Driven Validation Result ===`)
+
 ```json
 {
   "passed": false,
@@ -94,6 +95,7 @@
 ```
 
 ### A.2 Dataset 2 (`=== Messy Survey Validation Result ===`)
+
 ```json
 {
   "primary_key_check": {
