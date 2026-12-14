@@ -12,7 +12,7 @@ def check_get_endpoint(url, params=None, headers=None, timeout=5):
         return output
 def check_bearer_auth(url,token_env_var ="QA_API_TOKEN",timeout=5):
     token=os.getenv(token_env_var)
-    if not token:
+    if not token or not token.strip():
         raise ValueError("Missing QA_API_TOKEN in terminal environment!")
     else:
         auth_headers={"Authorization":f"Bearer {token}"}
